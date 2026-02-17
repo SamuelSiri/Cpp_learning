@@ -1,0 +1,69 @@
+/*
+int number1=2, number2=1;
+string cadena="Hello";
+//typedef string caden;
+using caden = string;
+int numero=1;
+cout<<(numero+=2)<<"\n";
+int array[]={1,2,3,4,5};
+vector<int> arr={1,2,3,4,5,6,7,8,9};
+
+
+
+caden sasa="Hellso";
+
+ cout<<number1 <<" "<< number2 <<cadena << "\n"<< sasa << "\n";
+
+   for(size_t i=0; i<size(array); i++){
+    cout<<"Valor de vuelta numero: "<<i<<"\n"<<"Valor array: "<<array[i]<<"\n";
+   }
+
+   for(size_t i=0; i<size(arr); i++){
+   cout<<"Valor de vueltas: " << i <<" Valor del array: "<<arr[i]<<"\n" ;
+
+   }
+
+  for(auto x : arr){
+    cout<<x<<"\n";
+  }
+
+double decimalnumber=3.4;
+
+cout<<to_string(decimalnumber)<<"\n";
+
+string saludo;
+
+getline(cin,saludo);
+
+cout<<saludo<<"\n";
+
+
+
+vector<int> arreglo={2,6,1,3,7,4,9,0,5,8};
+size_t arreglosize = size(arreglo);
+cout<<arreglosize;
+*/
+//int a=2 , b=5, c;
+
+/*
+vector<int> arr={-5, -2, -8, -1};
+
+int highest_value=arr[0];
+for(auto x : arr){
+
+   if(x>=highest_value){
+    highest_value=x;
+  }
+}
+ cout<<"The highest value of the array is : "<<highest_value<<"\n";
+
+
+
+cout<<size(arr);
+
+//cout<<"This is de higest value: "<<;
+
+*/
+
+cin.ignore(numeric_limits<streamsize>::max(), '\n');
+int cantidad_letras=static_cast<int>(palabra.length())
